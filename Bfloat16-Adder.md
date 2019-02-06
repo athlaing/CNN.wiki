@@ -1,4 +1,4 @@
-# Bfloat16 Adder
+verilog/adder_comb/bfloat16_adder.v
 ## 1. Overview
 The function for adder can be described as shown:
 module bfloat_adder(clk, a, b, out);
