@@ -1,3 +1,5 @@
+verilog/adder_comb/bfloat16_mult.v
+------------
 
 # bfloat16 Multiplier
 ## 1. Overview
